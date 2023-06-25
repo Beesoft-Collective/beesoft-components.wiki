@@ -1,0 +1,2 @@
+# Date Time Component
+This is the first component created in the library; there are 4 display settings Date, Time, Date Time and Date Range. The date component displays its date information using the browsers chosen locale.
