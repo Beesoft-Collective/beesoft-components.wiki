@@ -10,4 +10,4 @@ or
 
 Below are the list of components available in the library
 
-* [Date Component](/DateTime)
+* [Date Component](/Date-Time-Component)
