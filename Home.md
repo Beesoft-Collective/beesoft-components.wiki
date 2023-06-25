@@ -10,4 +10,4 @@ or
 
 Below are the list of components available in the library
 
-* [Date Component](/Date-Time-Component)
+* [Date Component](//Beehive-Software-Consultants/beesoft-components/wiki/Date-Time-Component)
